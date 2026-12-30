@@ -1,0 +1,13 @@
+{
+ "payments": 56962,
+ "fraud": 75,
+ "per_1000": 1.0,
+ "Tripwire's learner": {
+  "ranking": 0.796951263091549,
+  "caught": 60
+ },
+ "logistic regression": {
+  "ranking": 0.7759106634995646,
+  "caught": 62
+ }
+}

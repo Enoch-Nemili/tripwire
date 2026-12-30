@@ -45,6 +45,17 @@ With every method allowed to bother the same number of honest customers (10 in 1
 
 Half of the decisions take under 0.1 milliseconds, and 99 in 100 take under 1.5. That's the decision only, on one cloud processor, without a network or a database.
 
+## On real payments, it's a tie
+
+I also tried the same learner on [284,807 real card payments](https://www.openml.org/d/1597) from Europe in 2013, learning from the earlier ones and testing on the last 56,962. Checking 1 honest payment in 1,000:
+
+| | Fraud caught, of 75 | Ranking score (1 is perfect) |
+|---|---|---|
+| Tripwire's learner | 60 | 0.797 |
+| Logistic regression | 62 | 0.776 |
+
+With only 75 frauds, that gap is too small to call a winner. The bank hid what each column means and which customer paid, so Tripwire's memory, reasons and weekly retraining couldn't be used. In my made-up cities those are what put it ahead, so its lead there isn't proven on real payments.
+
 ## How it works
 
 1. **Remember.** [`memory.py`](tripwire/memory.py) keeps a small summary of each customer and shop. Training and live use share this code, so they can't drift apart.
@@ -65,11 +76,11 @@ bash run.sh real     # check the learner on 284,807 real payments
 bash run.sh test     # the full test (an hour or more)
 ```
 
-`real` uses a [public dataset](https://www.openml.org/d/1597) of European card payments from 2013. Its columns are hidden, so it tests the learner but not the memory or the reasons. I haven't added a result yet.
+`real` downloads about 150 MB the first time.
 
 ## Limits
 
-- **The cities are made up, and I wrote both sides:** the thieves and the detector. Expect lower scores on real payments.
+- **The cities are made up, and I wrote both sides:** the thieves and the detector. On real payments its learner only tied with a simpler method.
 - **It bothers people with new phones.** The first payment from a new phone is checked about 1 time in 3. On holiday it's 1 in 7, and in ordinary life 1 in 75.
 - **A thief holding the customer's own phone does better.** On the website, a $1,200 order from Maya's phone goes straight through.
 - **It's too modest.** When it says 10%, the truth is nearer 30%. The order is right but the numbers are low.
