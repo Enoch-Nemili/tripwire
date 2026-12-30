@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tripwire · Enoch Das Nemili</title>
+<meta name="description" content="Fraud detection that decides on each card payment as it arrives and says why in plain words. Try to rob a customer: the real engine runs in your browser.">
+<meta name="author" content="Enoch Das Nemili">
+<meta name="theme-color" content="#cdbef7">
+<link rel="canonical" href="https://enoch-nemili.github.io/tripwire/">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<meta property="og:title" content="Tripwire">
+<meta property="og:description" content="Try to rob a customer. The real fraud engine runs in your browser and tells you what gave you away.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enoch-nemili.github.io/tripwire/">
+<meta property="og:image" content="https://enoch-nemili.github.io/tripwire/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Tripwire","url":"https://enoch-nemili.github.io/tripwire/","codeRepository":"https://github.com/Enoch-Nemili/tripwire","author":{"@type":"Person","name":"Enoch Das Nemili","url":"https://enoch-nemili.github.io/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Martian+Mono:wght@400;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to the content</a>
+<noscript><p class="needs-js">The interactive parts of this page need JavaScript turned on.</p></noscript>
+<nav class="topnav" aria-label="Page"><a class="me" href="https://enoch-nemili.github.io/">Enoch Das Nemili</a><div><a href="#rob">Try to rob her</a><a href="#results">Results</a><a href="#limits">Limits</a><a class="gh" href="https://github.com/Enoch-Nemili/tripwire">GitHub</a></div></nav>
+<main id="content" tabindex="-1">
+<header class="hero">
+  <div class="say"><h1>Every payment<br>crosses the wire.</h1><p>Tripwire checks each card payment as it arrives, stops the bad ones, and says why in plain words.</p></div>
+  <div class="line" id="line" role="img" aria-label="Payment tickets slide along a rail and cross a red beam. Risky ones are stamped.">
+    <div class="rail" aria-hidden="true"></div><div class="tickets" id="tickets"></div><div class="beam" id="beam" aria-hidden="true"><i></i></div>
+  </div>
+  <div class="deck"><p id="hero-say" aria-live="off">These are decisions from a real run. Trouble is packed closer together here than in real life.</p><div><button type="button" id="hold">Pause</button><button type="button" id="next">Next bad one</button></div></div>
+</header>
+
+<section id="rob"><div class="wrap">
+  <div class="head"><h2>You've got Maya's card. Spend it.</h2><p>Maya is a made-up customer in Washington with 139 days of ordinary shopping behind her. The same model as the Python project is running on this page, and it knows her habits.</p></div>
+  <div class="tabs" role="group" aria-label="Who are you?"><button type="button" data-role="thief" aria-pressed="true">I'm the thief</button><button type="button" data-role="maya" aria-pressed="false">I'm Maya, on holiday in Miami</button></div>
+  <div class="till">
+    <div class="pick">
+      <div id="shops" class="shops" role="radiogroup" aria-label="Where to pay"></div>
+      <label class="amt">How much <output id="amt-out">$60</output><input type="range" id="amt" min="0" max="100" value="50"></label>
+      <fieldset id="dev"><legend>Paying online from</legend><label><input type="radio" name="dev" value="mine" checked> <span data-thief="My laptop" data-maya="A hotel computer">My laptop</span></label><label><input type="radio" name="dev" value="hers"> <span data-thief="Maya's own phone" data-maya="My phone">Maya's own phone</span></label></fieldset>
+      <fieldset id="wait"><legend>Wait first</legend><label><input type="radio" name="wait" value="2" checked> 2 minutes</label><label><input type="radio" name="wait" value="60"> 1 hour</label><label><input type="radio" name="wait" value="600"> 10 hours</label></fieldset>
+      <button type="button" class="pay" id="pay">Pay</button>
+    </div>
+    <div class="verdict">
+      <div class="slip" id="slip" aria-live="polite"></div>
+      <div class="push"><h3>What pushed the decision</h3><div id="push"></div></div>
+    </div>
+    <div class="tally"><div><b id="got">$0</b><span id="got-l">you got away with</span></div><div><b id="clock">12:00</b><span id="day">Monday</span></div><ol id="hist" aria-label="Your payments"></ol><button type="button" id="again">Start again</button></div>
+  </div>
+</div></section>
+
+<section id="results"><div class="wrap"><div class="head"><h2>Five made-up cities, 50 days each</h2><p>I picked the settings on two other cities, then ran these five once. Each has about 625,000 payments, and honest people who holiday, splurge and buy new phones.</p></div>
+<div class="big"><div><b>96%</b><span>less money lost to fraud than with no checks: $6,463 instead of $167,101</span></div><div><b>19</b><span>honest payments in every 1,000 got an "is this you?" text. Fewer than 1 in 1,000 was refused</span></div><div><b>0.1 ms</b><span>to make a typical decision, on one ordinary processor</span></div></div>
+<div class="two"><svg class="chart" viewBox="0 0 780 380" role="img" aria-label="Share of the new tactic caught each week. Tripwire catches none for three weeks, then 87 percent in week four and nearly all after that. Logistic regression reaches 59 percent in week six. The model that never retrains stays at zero.">
+<g stroke="#d9d2e8"><line x1="60" x2="640" y1="300" y2="300"/><line x1="60" x2="640" y1="175" y2="175"/><line x1="60" x2="640" y1="50" y2="50"/></g>
+<text x="50" y="305" text-anchor="end">0%</text><text x="50" y="180" text-anchor="end">50%</text><text x="50" y="55" text-anchor="end">100%</text><text x="60" y="330" text-anchor="middle">1</text><text x="142" y="330" text-anchor="middle">2</text><text x="224" y="330" text-anchor="middle">3</text><text x="306" y="330" text-anchor="middle">4</text><text x="388" y="330" text-anchor="middle">5</text><text x="470" y="330" text-anchor="middle">6</text><text x="552" y="330" text-anchor="middle">7</text><text x="634" y="330" text-anchor="middle">8</text><text x="347" y="364" text-anchor="middle">Weeks since the new tactic appeared</text>
+<path class="ln" pathLength="1" d="M60 300 L142 300 L224 300 L306 300 L388 299 L470 299 L552 300 L634 300" stroke="#8d82a5"/><path class="ln" pathLength="1" d="M60 300 L142 300 L224 300 L306 300 L388 286 L470 152 L552 60 L634 50" stroke="#1b45d8"/><path class="ln" pathLength="1" d="M60 300 L142 300 L224 300 L306 82 L388 60 L470 50 L552 50 L634 50" stroke="#ff1f3d"/>
+<g class="dot"><text x="318" y="66" text-anchor="end" style="fill:#c8102e;font-weight:700">Tripwire</text><text x="478" y="190" style="fill:#1b45d8;font-weight:700">Logistic regression</text><text x="646" y="306" style="font-weight:700">Never retrained</text></g></svg><div><h3>Then the thieves changed tactics</h3><p>On day 130 a gang starts taking small, regular amounts through fake subscriptions, copying each customer's own device. Nothing had ever seen it.</p><p>For three weeks everything misses it, because customers haven't noticed yet. Once their reports come in, a model that retrains every week catches on in week four. One that never retrains never does.</p></div></div>
+<div class="scroll"><table><thead><tr><th scope="col">Average of the five cities</th><th scope="col">Lost to fraud</th><th scope="col">Total cost, with mistakes and texts</th><th scope="col">Honest payments checked, per 1,000</th></tr></thead><tbody>
+<tr><th scope="row">No checks</th><td>$167,101<small>$155,791 to $175,193</small></td><td>$181,165<small>$170,626 to $189,458</small></td><td>0</td></tr>
+<tr><th scope="row">Hand-written rules</th><td>$19,907<small>$16,367 to $23,167</small></td><td>$40,793<small>$37,915 to $44,823</small></td><td>57</td></tr>
+<tr><th scope="row">Tripwire, never retrained</th><td>$11,337<small>$9,520 to $13,454</small></td><td>$18,516<small>$16,946 to $20,559</small></td><td>11</td></tr>
+<tr class="us"><th scope="row">Tripwire</th><td>$6,463<small>$4,845 to $7,756</small></td><td>$13,588<small>$12,276 to $15,023</small></td><td>19</td></tr></tbody></table></div></div></section>
+
+<section id="how"><div class="wrap">
+  <div class="head"><h2>What happens in that split second</h2></div>
+  <ol class="steps"><li><b>Remember</b><p>It keeps a small memory of every customer and shop: usual amounts, places, hours and devices.</p></li><li><b>Compare</b><p>It turns the payment into 36 numbers, such as "3 times the usual amount" or "917 miles from home".</p></li><li><b>Weigh</b><p>More than a hundred small decision trees turn those numbers into a chance of fraud.</p></li><li><b>Choose</b><p>It picks whatever costs least on average: let it through, text the customer, or refuse.</p></li><li><b>Explain</b><p>It works out which numbers mattered most and puts them in a sentence.</p></li></ol>
+</div></section>
+
+<section id="limits"><div class="wrap"><div class="head"><h2>What it can't do</h2></div><dl class="lims">
+<div><dt>The cities are made up</dt><dd>I wrote the customers, the thieves and the detector. Real fraud is messier, so expect lower scores on real payments.</dd></div>
+<div><dt>It bothers people with new phones</dt><dd>The first payment from a new phone is checked about 1 time in 3. On holiday it's 1 in 7, and in ordinary life about 1 in 75.</dd></div>
+<div><dt>Her own phone fools it</dt><dd>Try it above: a $1,200 order from Maya's own phone goes straight through, and only the next one gets checked. None of the thieves it learned from did that.</dd></div>
+<div><dt>It's too modest</dt><dd>When it says 10%, the truth is nearer 30%. The order is right, but the numbers are low, because some fraud hasn't been reported when it learns.</dd></div>
+<div><dt>One idea didn't help</dt><dd>I had it trust a place or device after a customer says "that's me". Costs came out the same with or without it.</dd></div>
+<div><dt>The costs are guesses</dt><dd>I assumed 50 cents for a text and $20 for refusing an honest customer. Change those and it makes different choices.</dd></div></dl></div></section>
+</main>
+<footer><div class="wrap"><p class="sign">Made by Enoch Das Nemili</p><p>MS Computer Science, George Washington University. <a href="https://enoch-nemili.github.io/">Portfolio</a>, <a href="https://github.com/Enoch-Nemili/tripwire">the code</a>, <a href="https://www.linkedin.com/in/enoch-nemili/">LinkedIn</a></p></div></footer>
+<script type="module" src="assets/app.js"></script>
+<script src="https://enoch-nemili.github.io/projects.js" defer></script>
+</body>
+</html>

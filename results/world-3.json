@@ -1,0 +1,587 @@
+{
+ "seed": 3,
+ "payments": 616232,
+ "tested": 173784,
+ "fraud_rate": 0.006641978994923989,
+ "same_bother": {
+  "Tripwire": {
+   "payments": 173784,
+   "fraud": 2040,
+   "fraud_dollars": 222272.45,
+   "ranking": 0.822239663568192,
+   "caught": 0.828921568627451,
+   "dollars_caught": 0.9526072619436192,
+   "bothered_per_1000": 9.991615427613192,
+   "blocked_per_1000": 0.0,
+   "cost": 41367.034999999996,
+   "cost_of_doing_nothing": 252872.45,
+   "by_tactic": {
+    "card testing": [
+     306,
+     306
+    ],
+    "stolen card": [
+     172,
+     221
+    ],
+    "account takeover": [
+     98,
+     98
+    ],
+    "cloned card": [
+     92,
+     113
+    ],
+    "leaked details": [
+     0,
+     0
+    ],
+    "slow drip": [
+     1023,
+     1302
+    ]
+   },
+   "bothered_by_life": {
+    "ordinary": 5.207844902501391,
+    "holiday": 163.79789006107717,
+    "new phone": 411.94029850746267,
+    "splurge": 74.19017763845349,
+    "gaming": 2.187815550319758
+   },
+   "drip_by_week": [
+    0.0,
+    0.0,
+    0.0,
+    0.9047619047619048,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "never retrained": {
+   "payments": 173784,
+   "fraud": 2040,
+   "fraud_dollars": 222272.45,
+   "ranking": 0.31666625297428325,
+   "caught": 0.3303921568627451,
+   "dollars_caught": 0.8625328510123498,
+   "bothered_per_1000": 9.991615427613192,
+   "blocked_per_1000": 0.0,
+   "cost": 73115.489,
+   "cost_of_doing_nothing": 252872.45,
+   "by_tactic": {
+    "card testing": [
+     306,
+     306
+    ],
+    "stolen card": [
+     174,
+     221
+    ],
+    "account takeover": [
+     98,
+     98
+    ],
+    "cloned card": [
+     95,
+     113
+    ],
+    "leaked details": [
+     0,
+     0
+    ],
+    "slow drip": [
+     1,
+     1302
+    ]
+   },
+   "bothered_by_life": {
+    "ordinary": 4.870241511462886,
+    "holiday": 184.06440866185451,
+    "new phone": 402.9850746268657,
+    "splurge": 63.21839080459771,
+    "gaming": 3.029283069673511
+   },
+   "drip_by_week": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.003968253968253968,
+    0.0,
+    0.0
+   ]
+  },
+  "logistic regression": {
+   "payments": 173784,
+   "fraud": 2040,
+   "fraud_dollars": 222272.45,
+   "ranking": 0.5130155021466599,
+   "caught": 0.5446078431372549,
+   "dollars_caught": 0.6309135927551974,
+   "bothered_per_1000": 9.991615427613192,
+   "blocked_per_1000": 0.0,
+   "cost": 113550.311,
+   "cost_of_doing_nothing": 252872.45,
+   "by_tactic": {
+    "card testing": [
+     248,
+     306
+    ],
+    "stolen card": [
+     93,
+     221
+    ],
+    "account takeover": [
+     70,
+     98
+    ],
+    "cloned card": [
+     70,
+     113
+    ],
+    "leaked details": [
+     0,
+     0
+    ],
+    "slow drip": [
+     630,
+     1302
+    ]
+   },
+   "bothered_by_life": {
+    "ordinary": 6.358197197891855,
+    "holiday": 132.98167684619656,
+    "new phone": 343.2835820895522,
+    "splurge": 19.853709508881924,
+    "gaming": 11.27566475934029
+   },
+   "drip_by_week": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.14754098360655737,
+    0.9444444444444444,
+    1.0,
+    1.0
+   ]
+  },
+  "rules": {
+   "payments": 173784,
+   "fraud": 2040,
+   "fraud_dollars": 222272.45,
+   "ranking": 0.10397236902464249,
+   "caught": 0.10098039215686275,
+   "dollars_caught": 0.3893037576181843,
+   "bothered_per_1000": 9.991615427613192,
+   "blocked_per_1000": 0.0,
+   "cost": 174100.7,
+   "cost_of_doing_nothing": 252872.45,
+   "by_tactic": {
+    "card testing": [
+     108,
+     306
+    ],
+    "stolen card": [
+     12,
+     221
+    ],
+    "account takeover": [
+     64,
+     98
+    ],
+    "cloned card": [
+     22,
+     113
+    ],
+    "leaked details": [
+     0,
+     0
+    ],
+    "slow drip": [
+     0,
+     1302
+    ]
+   },
+   "bothered_by_life": {
+    "ordinary": 2.3507199079718166,
+    "holiday": 24.430871737923376,
+    "new phone": 44.776119402985074,
+    "splurge": 14.629049111807733,
+    "gaming": 203.46684617973744
+   },
+   "drip_by_week": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "own_choice": {
+  "payments": 173784,
+  "fraud": 2040,
+  "fraud_dollars": 222272.45,
+  "ranking": 0.822239663568192,
+  "caught": 0.8254901960784313,
+  "dollars_caught": 0.9550738294377014,
+  "bothered_per_1000": 16.582820942798584,
+  "blocked_per_1000": 0.1863238308179616,
+  "cost": 25066.936999999998,
+  "cost_of_doing_nothing": 252872.45,
+  "by_tactic": {
+   "card testing": [
+    306,
+    306
+   ],
+   "stolen card": [
+    176,
+    221
+   ],
+   "account takeover": [
+    98,
+    98
+   ],
+   "cloned card": [
+    85,
+    113
+   ],
+   "leaked details": [
+    0,
+    0
+   ],
+   "slow drip": [
+    1019,
+    1302
+   ]
+  },
+  "bothered_by_life": {
+   "ordinary": 11.43475189276716,
+   "holiday": 123.26485285952249,
+   "new phone": 310.44776119402985,
+   "splurge": 243.46917450365726,
+   "gaming": 0.841467519353753
+  }
+ },
+ "honest_chances": [
+  [
+   0.0009222668505917939,
+   0.0019274409831717308,
+   169655
+  ],
+  [
+   0.020624622984653875,
+   0.03334968121628249,
+   2039
+  ],
+  [
+   0.10169056631930995,
+   0.3320754716981132,
+   530
+  ],
+  [
+   0.3512032548417568,
+   0.8227272727272728,
+   440
+  ],
+  [
+   0.6595338428824951,
+   0.980327868852459,
+   610
+  ],
+  [
+   0.8428173861576368,
+   0.9980392156862745,
+   510
+  ]
+ ],
+ "live": {
+  "Tripwire": {
+   "payments": 172202,
+   "fraud_tried": 458,
+   "never_happened": 1582,
+   "missed": 159,
+   "money_lost": 6390.38,
+   "asked_per_1000": 18.89440096888392,
+   "blocked_per_1000": 0.34353456307061675,
+   "cost": 13524.880000000001,
+   "by_tactic": {
+    "card testing": [
+     39,
+     39,
+     634
+    ],
+    "stolen card": [
+     41,
+     41,
+     3425
+    ],
+    "account takeover": [
+     48,
+     48,
+     0
+    ],
+    "cloned card": [
+     24,
+     26,
+     512
+    ],
+    "leaked details": [
+     0,
+     0,
+     0
+    ],
+    "slow drip": [
+     147,
+     170,
+     1818
+    ]
+   },
+   "asked_by_life": {
+    "ordinary": 13.941769666960507,
+    "holiday": 142.1432537479178,
+    "new phone": 295.5223880597015,
+    "splurge": 240.33437826541274,
+    "gaming": 0.5048805116122518
+   },
+   "micros": {
+    "50": 88.2399999682093,
+    "95": 133.06189980539781,
+    "99": 757.4527299311671,
+    "99.9": 1410.2415940219603
+   }
+  },
+  "without the shop alarm": {
+   "payments": 172234,
+   "fraud_tried": 490,
+   "never_happened": 1550,
+   "missed": 230,
+   "money_lost": 8116.22,
+   "asked_per_1000": 15.977268492640208,
+   "blocked_per_1000": 0.3726476616359232,
+   "cost": 15864.62,
+   "by_tactic": {
+    "card testing": [
+     39,
+     39,
+     616
+    ],
+    "stolen card": [
+     41,
+     41,
+     3739
+    ],
+    "account takeover": [
+     48,
+     48,
+     0
+    ],
+    "cloned card": [
+     24,
+     26,
+     447
+    ],
+    "leaked details": [
+     0,
+     0,
+     0
+    ],
+    "slow drip": [
+     108,
+     170,
+     3313
+    ]
+   },
+   "asked_by_life": {
+    "ordinary": 11.1221561603241,
+    "holiday": 137.1460299833426,
+    "new phone": 283.5820895522388,
+    "splurge": 228.3176593521421,
+    "gaming": 0.5048805116122518
+   },
+   "micros": {
+    "50": 85.17100013705203,
+    "95": 127.40905001464854,
+    "99": 655.6464299728801,
+    "99.9": 1271.2801879151891
+   }
+  },
+  "without remembering yes": {
+   "payments": 172200,
+   "fraud_tried": 456,
+   "never_happened": 1584,
+   "missed": 156,
+   "money_lost": 6268.1900000000005,
+   "asked_per_1000": 19.074902179988822,
+   "blocked_per_1000": 0.34935718278367806,
+   "cost": 13411.79,
+   "by_tactic": {
+    "card testing": [
+     39,
+     39,
+     634
+    ],
+    "stolen card": [
+     41,
+     41,
+     3394
+    ],
+    "account takeover": [
+     48,
+     48,
+     0
+    ],
+    "cloned card": [
+     25,
+     26,
+     421
+    ],
+    "leaked details": [
+     0,
+     0,
+     0
+    ],
+    "slow drip": [
+     147,
+     170,
+     1818
+    ]
+   },
+   "asked_by_life": {
+    "ordinary": 13.741708398196948,
+    "holiday": 158.24541921154915,
+    "new phone": 304.4776119402985,
+    "splurge": 241.901776384535,
+    "gaming": 0.5048805116122518
+   },
+   "micros": {
+    "50": 90.14899978865287,
+    "95": 134.468249962083,
+    "99": 795.7093603272522,
+    "99.9": 1501.684685140849
+   }
+  },
+  "never retrained": {
+   "payments": 172286,
+   "fraud_tried": 542,
+   "never_happened": 1498,
+   "missed": 295,
+   "money_lost": 11135.77,
+   "asked_per_1000": 9.269610583193591,
+   "blocked_per_1000": 0.10480715483510342,
+   "cost": 17671.97,
+   "by_tactic": {
+    "card testing": [
+     37,
+     39,
+     2023
+    ],
+    "stolen card": [
+     40,
+     41,
+     4257
+    ],
+    "account takeover": [
+     48,
+     48,
+     0
+    ],
+    "cloned card": [
+     25,
+     28,
+     904
+    ],
+    "leaked details": [
+     0,
+     0,
+     0
+    ],
+    "slow drip": [
+     97,
+     170,
+     3951
+    ]
+   },
+   "asked_by_life": {
+    "ordinary": 6.383204856487299,
+    "holiday": 69.4058856191005,
+    "new phone": 217.91044776119404,
+    "splurge": 138.45350052246604,
+    "gaming": 0.1682935038707506
+   },
+   "micros": {
+    "50": 85.50199981982587,
+    "95": 122.29649996697844,
+    "99": 530.8032497623562,
+    "99.9": 749.2988249714614
+   }
+  },
+  "rules": {
+   "payments": 172530,
+   "fraud_tried": 786,
+   "never_happened": 1254,
+   "missed": 647,
+   "money_lost": 20554.73,
+   "asked_per_1000": 46.44703745109,
+   "blocked_per_1000": 0.1455654928265325,
+   "cost": 39534.42999999999,
+   "by_tactic": {
+    "card testing": [
+     38,
+     39,
+     794
+    ],
+    "stolen card": [
+     31,
+     41,
+     10749
+    ],
+    "account takeover": [
+     48,
+     48,
+     0
+    ],
+    "cloned card": [
+     22,
+     28,
+     1361
+    ],
+    "leaked details": [
+     0,
+     0,
+     0
+    ],
+    "slow drip": [
+     0,
+     170,
+     7649
+    ]
+   },
+   "asked_by_life": {
+    "ordinary": 33.285193590537105,
+    "holiday": 101.05496946141032,
+    "new phone": 74.6268656716418,
+    "splurge": 339.60292580982235,
+    "gaming": 275.8330528441602
+   },
+   "micros": {
+    "50": 87.58800004216027,
+    "95": 119.08920023415699,
+    "99": 157.07297008248128,
+    "99.9": 452.8555269763565
+   }
+  }
+ },
+ "nothing": {
+  "money_lost": 167722.63999999998,
+  "cost": 181612.63999999998,
+  "missed": 926.0
+ }
+}

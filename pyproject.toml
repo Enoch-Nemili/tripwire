@@ -1,0 +1,37 @@
+[project]
+name = "tripwire"
+version = "0.1.0"
+description = "Scores card payments as they arrive, stops the bad ones and says why in plain words."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Enoch Das Nemili" }]
+dependencies = ["numpy>=1.26", "scikit-learn>=1.4", "lightgbm>=4.3", "click>=8.1", "pandas>=2.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+tripwire = "tripwire.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tripwire"]
+
+[tool.ruff]
+line-length = 200
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
